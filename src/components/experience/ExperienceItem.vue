@@ -15,9 +15,12 @@
     </div>
 
     <ul class="experience-item-description">
-      <li v-for="(description, index) in experience.description" :key="index" class="experience-item-description-item">
-        {{ description }}
-      </li>
+      <li
+        v-for="(description, index) in experience.description"
+        :key="index"
+        v-html="description"
+        class="experience-item-description-item"
+      ></li>
     </ul>
 
     <base-badges :badges="experience.badges" />

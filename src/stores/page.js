@@ -12,7 +12,11 @@ export const usePageStore = defineStore('page', () => {
       title: 'FootballTeam Game',
       logo: 'footballteam-logo.png',
       position: 'Frontend Developer (Remote)',
-      description: [],
+      description: [
+        'Development and maintenance of web-based game application - implementation of new features, advanced animations, bug fixes, and mobile optimization improvements (Vue.js 2)',
+        'Built mobile application from scratch for Android and iOS platforms (Vue.js 3, Ionic)',
+        'Created landing page for affiliate system <a class="underline text-light-secondary" href="https://affiliate.footballteamgame.com" target="_blank">https://affiliate.footballteamgame.com</a> (JavaScript)',
+      ],
       badges: [
         { name: 'Vue 2/3', icon: 'vue' },
         { name: 'JavaScript', icon: 'js' },
@@ -30,11 +34,10 @@ export const usePageStore = defineStore('page', () => {
       logo: 'offsite-logo.png',
       position: 'Full-stack Developer (On-site Katowice)',
       description: [
-        "Maintaining company's website (Nuxt.js)- fixing bugs. creating new features,taking care Of SEO aspects, managing PC and mobile optimalization",
-        "Maintaining company's web application (Vue.js, PHP) - fixing bugs and creating new features",
-        "Migrated company's web application from Old server to new dockerized version",
-        "Designed and implemented external API to connect company's website with their web application",
-        'Designed discord bot to catch live statistics from web application through API and send them as notifications to company employees on discord app',
+        'Website development and maintenance - bug fixes, feature implementation, SEO optimization, and cross-device performance enhancement for desktop and mobile platforms (Nuxt.js)',
+        'Web application maintenance and enhancement - debugging, feature development, and system improvements (Vue.js, PHP)',
+        'API design and implementation - developed external API integration to establish seamless communication between company website and web application',
+        'Discord bot development - designed and implemented automated bot for real-time statistics monitoring via API integration with notification delivery to company employees through Discord platform',
       ],
       badges: [
         { name: 'Vue 2', icon: 'vue' },
