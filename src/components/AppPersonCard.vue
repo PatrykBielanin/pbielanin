@@ -1,11 +1,13 @@
 <template>
   <base-card class="app-person-card">
-    <base-icon name="user" />
+    <div class="app-person-card-img-wrapper">
+      <div class="app-person-card-img-wrapper-image" />
+    </div>
 
     <div class="app-person-card-description">
       <h2 class="app-person-card-description-title">Patrick - Frontend Developer</h2>
       <span class="app-person-card-description-text"
-        >Over 4 years of commercial experience in developing web applications built on Vue.js and Laravel backend.
+        >Over 4 years of commercial experience in developing web applications built on Vue.js and a Laravel backend.
         Currently responsible for developing and optimizing FootballTeam Game, including implementation of a mobile
         version for Android and iOS platforms.</span
       >
@@ -42,18 +44,59 @@
 
 <style lang="scss" scoped>
   .app-person-card {
-    @apply flex h-auto w-full flex-col items-center justify-start gap-8 px-6 py-5 text-center;
+    @apply relative flex h-auto w-full flex-col items-start justify-start overflow-hidden px-6 py-5 text-center;
 
-    @screen md {
+    @screen lg {
       @apply flex-row p-10 text-left;
     }
 
-    &-img {
-      @apply h-24 w-24 rounded-3xl;
+    &-img-wrapper {
+      @apply relative h-[32rem] w-full;
+
+      @screen lg {
+        @apply -mr-24 h-60 w-full;
+      }
+
+      @screen xl {
+        @apply -mr-40;
+      }
+
+      &-image {
+        @apply h-full w-full;
+        @apply rounded-xl bg-cover bg-top bg-no-repeat;
+        background-image: url('/images/person.png');
+
+        @screen lg {
+          @apply bg-cover bg-left;
+        }
+
+        @screen xl {
+          @apply bg-contain;
+        }
+      }
+
+      &::after {
+        content: '';
+        @apply absolute left-1/2 top-1/2 z-10 h-full w-full -translate-x-1/2 -translate-y-1/2;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(17, 24, 39, 1) 65%);
+
+        @screen lg {
+          @apply left-0 top-0 translate-x-0 translate-y-0;
+          background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(17, 24, 39, 1) 75%);
+        }
+
+        @screen xl {
+          background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(17, 24, 39, 1) 60%);
+        }
+      }
     }
 
     &-description {
-      @apply flex flex-col items-start justify-center gap-y-6;
+      @apply z-10 -mt-56 flex flex-col items-start justify-center gap-y-6;
+
+      @screen lg {
+        @apply mt-0;
+      }
 
       @screen md {
         @apply gap-y-3;
@@ -78,7 +121,7 @@
           @apply flex-row;
         }
 
-        @screen md {
+        @screen lg {
           @apply justify-start;
         }
       }

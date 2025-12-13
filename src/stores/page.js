@@ -13,8 +13,8 @@ export const usePageStore = defineStore('page', () => {
       logo: 'footballteam-logo.png',
       position: 'Frontend Developer (Remote)',
       description: [
-        'Development and maintenance of web-based game application - implementation of new features, advanced animations, bug fixes, and mobile optimization improvements (Vue.js 2)',
-        'Built mobile application from scratch for Android and iOS platforms (Vue.js 3, Ionic)',
+        'Development and maintenance of web-based game application - implementation of new features, advanced animations, bug fixes, and mobile optimization improvements (Vue.js 2, Vuex, Tailwind, Anime.js)',
+        'Built mobile application from scratch for Android and iOS platforms (Vue.js 3, Ionic, Pinia, Tailwind)',
         'Created landing page for affiliate system <a class="underline text-light-secondary" href="https://affiliate.footballteamgame.com" target="_blank">https://affiliate.footballteamgame.com</a> (JavaScript)',
       ],
       badges: [
@@ -35,9 +35,9 @@ export const usePageStore = defineStore('page', () => {
       position: 'Full-stack Developer (On-site Katowice)',
       description: [
         'Website development and maintenance - bug fixes, feature implementation, SEO optimization, and cross-device performance enhancement for desktop and mobile platforms (Nuxt.js)',
-        'Web application maintenance and enhancement - debugging, feature development, and system improvements (Vue.js, PHP)',
+        'Web application maintenance and enhancements - debugging, feature development, and system improvements (Vue.js 2/3, PHP)',
         'API design and implementation - developed external API integration to establish seamless communication between company website and web application',
-        'Discord bot development - designed and implemented automated bot for real-time statistics monitoring via API integration with notification delivery to company employees through Discord platform',
+        'Discord bot development - designed and implemented an automated bot for real-time statistics monitoring via API integration with notification delivery to company employees through Discord platform',
       ],
       badges: [
         { name: 'Vue 2', icon: 'vue' },
