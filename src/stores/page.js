@@ -5,7 +5,7 @@ export const usePageStore = defineStore('page', () => {
   // STATE
   const isMenuOpen = ref(false);
 
-  const resumeUrl = ref('https://files.pbielanin.pl/s/i6BrAAcQAsDAoNs');
+  const resumeUrl = ref('https://files.pbielanin.pl/s/9Fta7Ee6oa6YwgR');
 
   const experiences = ref([
     {
